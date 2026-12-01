@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="cd_history">Calculation history</string>
+    <string name="cd_scientific_mode">Toggle scientific keypad</string>
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_copy_result">Copy result</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_clear_history">Clear history</string>
+    <string name="history_title">History</string>
+    <string name="history_empty_title">No calculations yet</string>
+    <string name="history_empty_subtitle">Your completed equations will appear here for quick recall.</string>
+    <string name="clear_all">Clear</string>
+    <string name="copied_to_clipboard">Result copied to clipboard</string>
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+    <string name="error_invalid_expression">Invalid expression</string>
+    <string name="error_domain">Math domain error</string>
+    <string name="angle_deg">DEG</string>
+    <string name="angle_rad">RAD</string>
+</resources>
